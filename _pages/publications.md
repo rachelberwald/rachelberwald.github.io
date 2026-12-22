@@ -16,7 +16,7 @@ nav_order: 2
         <a href="http://rachelberwald.github.io/assets/pdf/pre_existing_beliefs.pdf">[paper]</a> <a href="http://rachelberwald.github.io/assets/pdf/The_Power_of_Pre_existing_Beliefs_Appendices.pdf">[appendix]</a> 
     </li>
 </ol>
-
+<br>
 <h2 class="year">Working Papers</h2>
 <ol>
     <li>
@@ -29,7 +29,7 @@ nav_order: 2
         Correcting Misinformation, but Sustaining Conclusions: The Role of Emotional and Partisan Attachments in Narrative Persistence (with Seonhye Noh)
     </li>
 </ol>
-
+<br>
 <h2 class="year">Public Facing Scholarship</h2>
 <ol>
     <li>
